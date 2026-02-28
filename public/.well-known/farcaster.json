@@ -1,0 +1,26 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "Polymarket Alerts",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_56c42783-f57f-4570-b69b-28395f03c179-KWuqzzcHqVZnQgjvIoudj3bi14aFN3",
+    "homeUrl": "https://detail-my-691.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_56c42783-f57f-4570-b69b-28395f03c179-KWuqzzcHqVZnQgjvIoudj3bi14aFN3",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "Polymarket Alerts",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_56c42783-f57f-4570-b69b-28395f03c179-KWuqzzcHqVZnQgjvIoudj3bi14aFN3"
+  },
+  "baseBuilder": {
+    "allowedAddresses": [
+      ""
+    ]
+  }
+}
